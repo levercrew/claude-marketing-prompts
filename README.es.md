@@ -261,3 +261,9 @@ La ficha de marca, porque la usan otros cinco prompts. Después, el informe sema
 ## Quién lo mantiene
 
 [LeverCrew](https://www.levercrew.com/es/), una agencia de marketing con IA para equipos de ventas y marketing, en Barcelona y Madrid. En nuestros [talleres de Claude](https://www.levercrew.com/es/talleres/) enseñamos a los equipos a usar Claude con sus propios archivos. Contacto: info@levercrew.com
+
+## Licencia
+
+Puedes copiar, cambiar y compartir este trabajo, también en proyectos comerciales, si citas a LeverCrew y enlazas a este repositorio. Licencia: [CC BY 4.0](LICENSE). Los nombres de productos y las marcas son de sus propietarios.
+
+Cita para copiar: "Fuente: [LeverCrew](https://github.com/levercrew/claude-marketing-prompts), CC BY 4.0".

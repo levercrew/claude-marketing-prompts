@@ -267,3 +267,9 @@ Long enough to name the job, the reader, the files, the format and what to do wh
 ## About
 
 [LeverCrew](https://www.levercrew.com/) is an AI marketing agency for sales and marketing teams, based in Barcelona and Madrid. We teach teams to use Claude with their own files in our [Claude workshops](https://www.levercrew.com/workshops/). Did you run the test with another model? [Open an issue](https://github.com/levercrew/claude-marketing-prompts/issues) and tell us what it found. Contact: info@levercrew.com
+
+## Licence
+
+You can copy, change and share this work, also in commercial projects, if you credit LeverCrew and link to this repository. Licence: [CC BY 4.0](LICENSE). Product names and trademarks belong to their owners.
+
+Credit line to copy: "Source: [LeverCrew](https://github.com/levercrew/claude-marketing-prompts), CC BY 4.0".
